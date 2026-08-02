@@ -1,33 +1,38 @@
 # Zephyr Parse
 
-**Game** · **C** · **v0.1.0**
+**C** · **v0.1.0**
 
-_Memory card matching game for the terminal_
+_Word-count CLI: lines, words and bytes from a file or stdin_
 
 ---
 
 ## Features
 
-- **Lightweight** — Minimal dependencies, no bloat
-- **Fast** — Optimized for speed and low resource usage
-- **CLI-first** — Designed for the terminal, works with pipes
+- Counts lines, words and bytes (wc-style)
+- Reads from a file argument or stdin
+- Zero external dependencies, builds with any C compiler
 
 ## Installation
 
 ```bash
 git clone https://github.com/DevCode01/zephyr-parse.git
 cd zephyr-parse
+make
 ```
 
 ## Usage
 
 ```bash
-./zephyr-parse.py --help
+./zephyr-parse README.md
+# or via stdin:
+printf 'hello world\n' | ./zephyr-parse
 ```
 
 ## Development
 
-Contributions are welcome! Feel free to open issues or submit PRs.
+```bash
+make clean && make
+```
 
 ## License
 

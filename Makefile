@@ -1,8 +1,13 @@
-CC=gcc
-CFLAGS=-Wall -Wextra -O2
+CC      ?= cc
+CFLAGS  ?= -O2 -Wall -Wextra
+TARGET   = zephyr-parse
 
-$NAME: main.c
-	$(CC) $(CFLAGS) -o $NAME main.c
+all: $(TARGET)
+
+$(TARGET): main.c
+	$(CC) $(CFLAGS) -o $@ $<
 
 clean:
-	rm -f $NAME
+	rm -f $(TARGET)
+
+.PHONY: all clean
