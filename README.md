@@ -43,7 +43,7 @@ without one, stdin is read and labeled `(stdin)`.
 
 ```bash
 $ ./zephyr-parse README.md
-      62      302     1912 README.md
+      51      144      941 README.md
 ```
 
 ## License
