@@ -28,10 +28,22 @@ make
 printf 'hello world\n' | ./zephyr-parse
 ```
 
-## Development
+## How it works
+
+Reads the input byte by byte and tracks three counters: `lines` (newline
+characters), `words` (whitespace-delimited runs of characters) and `bytes`
+(total input size). With a file argument the filename is printed as a label;
+without one, stdin is read and labeled `(stdin)`.
+
+## Options
+
+- `file` - path to the file to count (reads stdin if omitted)
+
+## Example
 
 ```bash
-make clean && make
+$ ./zephyr-parse README.md
+      62      302     1912 README.md
 ```
 
 ## License
